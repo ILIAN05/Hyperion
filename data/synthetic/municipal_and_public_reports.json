@@ -1,0 +1,317 @@
+{
+  "relationships": [
+    {
+      "id": "REL-001",
+      "source_entity_id": "ENT-BRG-001",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "CROSSES",
+      "description": "Sint-Maartensbrug spans the central municipal reach of the Valder River.",
+      "evidence_source_ids": ["SRC-MUN-001"]
+    },
+    {
+      "id": "REL-002",
+      "source_entity_id": "ENT-BRG-002",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "CROSSES",
+      "description": "Oosterveld Viaduct crosses the Valder River on the eastern corridor.",
+      "evidence_source_ids": ["SRC-RD-001"]
+    },
+    {
+      "id": "REL-003",
+      "source_entity_id": "ENT-BRG-003",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "CROSSES",
+      "description": "Molenbeek Footbridge crosses the low-clearance confluence reach.",
+      "evidence_source_ids": ["SRC-MUN-002"]
+    },
+    {
+      "id": "REL-004",
+      "source_entity_id": "ENT-SEN-001",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "MONITORS",
+      "description": "WL-01 monitors upstream inflow stage entering Valderen.",
+      "evidence_source_ids": ["SRC-SEN-NET"]
+    },
+    {
+      "id": "REL-005",
+      "source_entity_id": "ENT-SEN-002",
+      "target_entity_id": "ENT-BRG-001",
+      "relationship_type": "MONITORS",
+      "description": "WL-02 is mounted directly on the upstream pier of Sint-Maartensbrug.",
+      "evidence_source_ids": ["SRC-SEN-NET", "SRC-MUN-001"]
+    },
+    {
+      "id": "REL-006",
+      "source_entity_id": "ENT-SEN-003",
+      "target_entity_id": "ENT-BRG-002",
+      "relationship_type": "MONITORS",
+      "description": "WL-03 monitors stage immediately upstream of Oosterveld Viaduct.",
+      "evidence_source_ids": ["SRC-SEN-NET"]
+    },
+    {
+      "id": "REL-007",
+      "source_entity_id": "ENT-SEN-004",
+      "target_entity_id": "ENT-FLD-001",
+      "relationship_type": "MONITORS",
+      "description": "WL-04 monitors Molenbeek confluence adjacent to Flood Zone A.",
+      "evidence_source_ids": ["SRC-SEN-NET"]
+    },
+    {
+      "id": "REL-008",
+      "source_entity_id": "ENT-SEN-005",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "MONITORS",
+      "description": "WL-05 monitors downstream discharge boundary.",
+      "evidence_source_ids": ["SRC-SEN-NET"]
+    },
+    {
+      "id": "REL-009",
+      "source_entity_id": "ENT-FLD-001",
+      "target_entity_id": "ENT-BRG-003",
+      "relationship_type": "THREATENS",
+      "description": "Molenbeek lowland overflow directly submerges approaches to Molenbeek Footbridge.",
+      "evidence_source_ids": ["SRC-MUN-002", "SRC-DRN-001"]
+    },
+    {
+      "id": "REL-010",
+      "source_entity_id": "ENT-FLD-001",
+      "target_entity_id": "ENT-RD-002",
+      "relationship_type": "THREATENS",
+      "description": "Overflow sheet water inundates Dijkweg West Embankment.",
+      "evidence_source_ids": ["SRC-MUN-002", "SRC-DRN-001"]
+    },
+    {
+      "id": "REL-011",
+      "source_entity_id": "ENT-FLD-002",
+      "target_entity_id": "ENT-BRG-001",
+      "relationship_type": "ADJACENT_TO",
+      "description": "Quayside seepage zone abuts southern abutment of Sint-Maartensbrug.",
+      "evidence_source_ids": ["SRC-MUN-001"]
+    },
+    {
+      "id": "REL-012",
+      "source_entity_id": "ENT-FAC-003",
+      "target_entity_id": "ENT-FLD-003",
+      "relationship_type": "OPERATED_BY",
+      "description": "Pumping Station PS-01 regulates drainage of Retention Basin Zuid.",
+      "evidence_source_ids": ["SRC-MUN-003"]
+    },
+    {
+      "id": "REL-013",
+      "source_entity_id": "ENT-FLD-003",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "FEEDS_INTO",
+      "description": "Controlled retention basin exchanges storage volume with Valder River.",
+      "evidence_source_ids": ["SRC-MUN-003"]
+    },
+    {
+      "id": "REL-014",
+      "source_entity_id": "ENT-RD-001",
+      "target_entity_id": "ENT-BRG-001",
+      "relationship_type": "ADJACENT_TO",
+      "description": "N-Valder-12 intersects northern approach of Sint-Maartensbrug.",
+      "evidence_source_ids": ["SRC-RD-001"]
+    },
+    {
+      "id": "REL-015",
+      "source_entity_id": "ENT-RD-001",
+      "target_entity_id": "ENT-BRG-002",
+      "relationship_type": "ADJACENT_TO",
+      "description": "N-Valder-12 crosses Oosterveld Viaduct.",
+      "evidence_source_ids": ["SRC-RD-001"]
+    },
+    {
+      "id": "REL-016",
+      "source_entity_id": "ENT-RD-004",
+      "target_entity_id": "ENT-FAC-002",
+      "relationship_type": "EVACUATION_ROUTE_FOR",
+      "description": "Kapelstraat provides dry uphill evacuation corridor to Sint-Jozef Reception Centre.",
+      "evidence_source_ids": ["SRC-MUN-001", "SRC-RD-001"]
+    },
+    {
+      "id": "REL-017",
+      "source_entity_id": "ENT-RD-003",
+      "target_entity_id": "ENT-FAC-003",
+      "relationship_type": "ADJACENT_TO",
+      "description": "Industrieweg Zuid provides heavy-equipment access to Pumping Station PS-01.",
+      "evidence_source_ids": ["SRC-MUN-003"]
+    },
+    {
+      "id": "REL-018",
+      "source_entity_id": "ENT-FAC-004",
+      "target_entity_id": "ENT-FAC-001",
+      "relationship_type": "OPERATED_BY",
+      "description": "Public Works Barrier Depot is dispatched by Valderen Municipal Coordination Centre.",
+      "evidence_source_ids": ["SRC-MUN-001"]
+    },
+    {
+      "id": "REL-019",
+      "source_entity_id": "ENT-FLD-004",
+      "target_entity_id": "ENT-BRG-002",
+      "relationship_type": "ADJACENT_TO",
+      "description": "Oosterveld washland borders eastern embankment of Oosterveld Viaduct.",
+      "evidence_source_ids": ["SRC-DRN-001"]
+    },
+    {
+      "id": "REL-020",
+      "source_entity_id": "ENT-WXS-003",
+      "target_entity_id": "ENT-RIV-001",
+      "relationship_type": "MONITORS",
+      "description": "AWS-03 monitors upper catchment precipitation feeding Valder River.",
+      "evidence_source_ids": ["SRC-MET-001"]
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-001",
+      "event_type": "FLOOD_ALERT",
+      "title": "Level-2 High-Water Watch Activated for De Valder",
+      "description": "Municipal Coordination Centre activated Level-2 flood watch after AWS-03 recorded 18.5 mm/h headwater rainfall and WL-01 exceeded 3.80 m alert threshold.",
+      "start_time": "2026-11-14T07:15:00Z",
+      "end_time": null,
+      "latitude": 50.9655,
+      "longitude": 4.7740,
+      "verification_status": "SUPPORTED",
+      "entity_ids": ["ENT-FAC-001", "ENT-RIV-001", "ENT-SEN-001", "ENT-WXS-003"],
+      "source_ids": ["SRC-MUN-001", "SRC-SEN-NET", "SRC-MET-001"],
+      "primary_observation_id": "OBS-023",
+      "created_at": "2026-11-14T07:20:00Z"
+    },
+    {
+      "id": "EVT-002",
+      "event_type": "BARRIER_DEPLOYMENT",
+      "title": "Sint-Maarten Quayside Stop-Log Deployment & Conflicting Bridge Reports",
+      "description": "Municipal crew issued closure order #2026-114 for Sint-Maartensbrug during quayside barrier erection, while commuter traffic feed continued reporting vehicle crossings.",
+      "start_time": "2026-11-14T08:00:00Z",
+      "end_time": null,
+      "latitude": 50.9606,
+      "longitude": 4.7755,
+      "verification_status": "CONTRADICTED",
+      "entity_ids": ["ENT-BRG-001", "ENT-FLD-002", "ENT-FAC-004"],
+      "source_ids": ["SRC-MUN-001", "SRC-PUB-001", "SRC-NEWS-001"],
+      "primary_observation_id": "OBS-001",
+      "created_at": "2026-11-14T09:20:00Z"
+    },
+    {
+      "id": "EVT-003",
+      "event_type": "INFRASTRUCTURE_RESTRICTION",
+      "title": "Molenbeek Lowland Overflow & Dijkweg West Closure",
+      "description": "Corroborated field and UAS observations confirmed 0.35 m inundation across Flood Zone A, submerging Molenbeek Footbridge approaches and closing Dijkweg West.",
+      "start_time": "2026-11-14T09:10:00Z",
+      "end_time": null,
+      "latitude": 50.9582,
+      "longitude": 4.7630,
+      "verification_status": "SUPPORTED",
+      "entity_ids": ["ENT-FLD-001", "ENT-BRG-003", "ENT-RD-002"],
+      "source_ids": ["SRC-MUN-002", "SRC-DRN-001"],
+      "primary_observation_id": "OBS-007",
+      "created_at": "2026-11-14T10:06:00Z"
+    },
+    {
+      "id": "EVT-004",
+      "event_type": "SPILLWAY_OPERATION",
+      "title": "Controlled Opening of Zuid Retention Basin Inlet Sluice",
+      "description": "Valder-Polder Water Board opened Retention Basin Zuid at 09:15 UTC to shave downstream river crest below 4.50 m at Lock WL-05.",
+      "start_time": "2026-11-14T09:15:00Z",
+      "end_time": null,
+      "latitude": 50.9520,
+      "longitude": 4.7885,
+      "verification_status": "SUPPORTED",
+      "entity_ids": ["ENT-FLD-003", "ENT-FAC-003", "ENT-SEN-005"],
+      "source_ids": ["SRC-MUN-003", "SRC-SEN-NET"],
+      "primary_observation_id": "OBS-042",
+      "created_at": "2026-11-14T09:42:00Z"
+    },
+    {
+      "id": "EVT-005",
+      "event_type": "INFRASTRUCTURE_RESTRICTION",
+      "title": "Sequential 7.5t Heavy-Vehicle Restriction on Oosterveld Viaduct",
+      "description": "Following unrestricted morning operation (06:00-10:00 UTC), Oosterveld Viaduct transitioned cleanly to a >7.5t heavy-vehicle restriction at 10:00 UTC.",
+      "start_time": "2026-11-14T10:00:00Z",
+      "end_time": null,
+      "latitude": 50.9659,
+      "longitude": 4.8045,
+      "verification_status": "SUPPORTED",
+      "entity_ids": ["ENT-BRG-002", "ENT-RD-001", "ENT-SEN-003"],
+      "source_ids": ["SRC-MUN-001", "SRC-RD-001"],
+      "primary_observation_id": "OBS-005",
+      "created_at": "2026-11-14T10:22:00Z"
+    },
+    {
+      "id": "EVT-006",
+      "event_type": "SENSOR_ANOMALY",
+      "title": "Gauge WL-04 Telemetry Stale (>36h Uplink Silence)",
+      "description": "Automated freshness monitor flagged Gauge WL-04 at Molenbeek Confluence as stale (last packet 2026-11-12T22:00Z).",
+      "start_time": "2026-11-13T04:00:00Z",
+      "end_time": null,
+      "latitude": 50.9579,
+      "longitude": 4.7622,
+      "verification_status": "UNCERTAIN",
+      "entity_ids": ["ENT-SEN-004"],
+      "source_ids": ["SRC-SEN-NET"],
+      "primary_observation_id": "OBS-012",
+      "created_at": "2026-11-14T06:00:00Z"
+    },
+    {
+      "id": "EVT-007",
+      "event_type": "SHELTER_ACTIVATION",
+      "title": "Sint-Jozef Reception Hall Placed on Precautionary Standby",
+      "description": "Dry elevated civic hall prepared along Kapelstraat evacuation corridor; zero casualties or mandatory evacuations.",
+      "start_time": "2026-11-14T09:00:00Z",
+      "end_time": null,
+      "latitude": 50.9742,
+      "longitude": 4.7705,
+      "verification_status": "SUPPORTED",
+      "entity_ids": ["ENT-FAC-002", "ENT-RD-004"],
+      "source_ids": ["SRC-MUN-001"],
+      "primary_observation_id": "OBS-045",
+      "created_at": "2026-11-14T09:16:00Z"
+    }
+  ],
+  "ambiguous_observations": [
+    {
+      "source_id": "SRC-PUB-002",
+      "entity_ref": "West Valder River Crossing",
+      "entity_type_hint": "BRIDGE",
+      "latitude": 50.9594,
+      "longitude": 4.7692,
+      "observed_at": "2026-11-14T10:48:00Z",
+      "observed_property": "operational_status",
+      "observed_value": "RESTRICTED_HEAVY_VEHICLES",
+      "notes": "Caller reported cones near 'West Valder River Crossing' midway between Molenbeek Footbridge and Sint-Maartensbrug."
+    },
+    {
+      "source_id": "SRC-PUB-002",
+      "entity_ref": "Valderen Valley Gauge",
+      "entity_type_hint": "WATER_SENSOR",
+      "latitude": 50.9591,
+      "longitude": 4.7685,
+      "observed_at": "2026-11-14T11:05:00Z",
+      "observed_property": "water_level_m",
+      "observed_value": "4.05",
+      "notes": "Report references generic 'Valderen Valley Gauge' within proximity of both WL-02 and WL-04."
+    }
+  ],
+  "hypothetical_claims": [
+    {
+      "id": "CLM-HYP-SPILLWAY-CAP",
+      "subject_entity_id": "ENT-FLD-003",
+      "predicate": "remaining_storage_hours",
+      "object_value": "9.5",
+      "unit": "h",
+      "valid_from": "2026-11-14T12:00:00Z",
+      "valid_to": "2026-11-14T21:30:00Z",
+      "created_at": "2026-11-14T11:45:00Z"
+    }
+  ],
+  "seed_reviews": [
+    {
+      "id": "REV-SEED-001",
+      "claim_id": "CLM-BRG004-DEBRIS",
+      "new_status": "WITHDRAWN",
+      "actor": "analyst.vandenberghe (Civil Duty Officer)",
+      "reason": "Withdrawn following direct visual inspection (OBS-010, SRC-MUN-001) and road patrol verification (OBS-011, SRC-RD-001) confirming sandbag pallets were stacked on shoulder rather than blocking Kanaalbrug Noord carriageway.",
+      "timestamp": "2026-11-14T09:28:00Z"
+    }
+  ]
+}

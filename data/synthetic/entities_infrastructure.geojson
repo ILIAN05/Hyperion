@@ -1,0 +1,437 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "ENT-RIV-001",
+      "properties": {
+        "name": "Valder River — Central Municipal Reach",
+        "entity_type": "RIVER",
+        "description": "Fictional lowland river channel traversing the synthetic municipality of Valderen-aan-de-Demer.",
+        "aliases": ["De Valder", "Valder Channel"],
+        "municipality": "Valderen-aan-de-Demer (Synthetic)",
+        "bankfull_stage_m": 4.1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [4.7420, 50.9520],
+          [4.7580, 50.9565],
+          [4.7750, 50.9605],
+          [4.7890, 50.9628],
+          [4.8050, 50.9660],
+          [4.8220, 50.9695]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-BRG-001",
+      "properties": {
+        "name": "Sint-Maartensbrug",
+        "entity_type": "BRIDGE",
+        "description": "Two-lane masonry-and-steel town centre bridge crossing the Valder River at Sint-Maarten Quayside.",
+        "aliases": ["Saint-Martin Bridge", "Sint-Maarten Town Bridge"],
+        "deck_elevation_m": 4.65,
+        "municipality": "Valderen-aan-de-Demer (Synthetic)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7755, 50.9606]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-BRG-002",
+      "properties": {
+        "name": "Oosterveld Viaduct",
+        "entity_type": "BRIDGE",
+        "description": "Eastern arterial road bridge carrying heavy agricultural and logistics traffic across the Valder.",
+        "aliases": ["Oosterveld Bridge", "Viaduct Oost"],
+        "deck_elevation_m": 5.30,
+        "municipality": "Valderen-aan-de-Demer (Synthetic)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.8045, 50.9659]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-BRG-003",
+      "properties": {
+        "name": "Molenbeek Footbridge",
+        "entity_type": "BRIDGE",
+        "description": "Low-clearance pedestrian and cycle timber-steel bridge near the Molenbeek tributary confluence.",
+        "aliases": ["Molenbeek Pedestrian Crossing"],
+        "deck_elevation_m": 3.95,
+        "municipality": "Valderen-aan-de-Demer (Synthetic)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7630, 50.9582]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-BRG-004",
+      "properties": {
+        "name": "Kanaalbrug Noord",
+        "entity_type": "BRIDGE",
+        "description": "Northern relief canal bridge connecting the industrial depot to the plateau road.",
+        "aliases": ["North Canal Bridge"],
+        "deck_elevation_m": 5.80,
+        "municipality": "Valderen-aan-de-Demer (Synthetic)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7820, 50.9710]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-RD-001",
+      "properties": {
+        "name": "N-Valder-12 Valley Arterial Road",
+        "entity_type": "ROAD",
+        "description": "Primary east-west municipal road running parallel to the northern riverbank.",
+        "aliases": ["N-Valder-12", "Valleiweg"],
+        "lanes": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [4.7480, 50.9555],
+          [4.7755, 50.9606],
+          [4.8045, 50.9659],
+          [4.8200, 50.9710]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-RD-002",
+      "properties": {
+        "name": "Dijkweg West Embankment",
+        "entity_type": "ROAD",
+        "description": "Low-lying embankment service road bordering the Molenbeek floodplain.",
+        "aliases": ["Dijkweg West"],
+        "lanes": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [4.7450, 50.9505],
+          [4.7590, 50.9548],
+          [4.7710, 50.9580]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-RD-003",
+      "properties": {
+        "name": "Industrieweg Zuid Access Corridor",
+        "entity_type": "ROAD",
+        "description": "Southern connector serving the retention spillway and pumping facility.",
+        "aliases": ["Industrieweg Zuid"],
+        "lanes": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [4.7755, 50.9606],
+          [4.7840, 50.9535],
+          [4.7960, 50.9510]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-RD-004",
+      "properties": {
+        "name": "Kapelstraat Evacuation Route",
+        "entity_type": "ROAD",
+        "description": "Designated uphill civilian evacuation route from Sint-Maarten toward Sint-Jozef Shelter.",
+        "aliases": ["Kapelstraat"],
+        "lanes": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [4.7755, 50.9606],
+          [4.7730, 50.9675],
+          [4.7705, 50.9740]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-SEN-001",
+      "properties": {
+        "name": "Gauge WL-01 Upper Valder Weir",
+        "entity_type": "WATER_SENSOR",
+        "description": "Upstream ultrasonic stage sensor providing early wave arrival lead time.",
+        "aliases": ["WL-01"],
+        "alert_threshold_m": 3.80
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7455, 50.9528]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-SEN-002",
+      "properties": {
+        "name": "Gauge WL-02 Sint-Maarten Pier",
+        "entity_type": "WATER_SENSOR",
+        "description": "Town-centre stage sensor mounted on the upstream pier of Sint-Maartensbrug.",
+        "aliases": ["WL-02"],
+        "alert_threshold_m": 4.10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7748, 50.9604]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-SEN-003",
+      "properties": {
+        "name": "Gauge WL-03 Oosterveld Culvert",
+        "entity_type": "WATER_SENSOR",
+        "description": "Pressure transducer monitoring stage immediately upstream of Oosterveld Viaduct.",
+        "aliases": ["WL-03"],
+        "alert_threshold_m": 4.40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.8032, 50.9656]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-SEN-004",
+      "properties": {
+        "name": "Gauge WL-04 Molenbeek Confluence",
+        "entity_type": "WATER_SENSOR",
+        "description": "Tributary stage gauge experiencing cellular telemetry dropout since 12 Nov.",
+        "aliases": ["WL-04"],
+        "alert_threshold_m": 3.60
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7622, 50.9579]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-SEN-005",
+      "properties": {
+        "name": "Gauge WL-05 Downstream Retention Lock",
+        "entity_type": "WATER_SENSOR",
+        "description": "Downstream boundary gauge verifying discharge exiting Valderen municipality.",
+        "aliases": ["WL-05"],
+        "alert_threshold_m": 4.50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.8205, 50.9692]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-WXS-001",
+      "properties": {
+        "name": "AWS-01 Valderen Plateau",
+        "entity_type": "WEATHER_STATION",
+        "description": "Northern plateau automatic weather station recording rainfall and wind vectors.",
+        "aliases": ["AWS-01"],
+        "elevation_m": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7680, 50.9765]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-WXS-002",
+      "properties": {
+        "name": "AWS-02 Oosterveld Polder",
+        "entity_type": "WEATHER_STATION",
+        "description": "Valley-floor weather station monitoring local convective rainfall.",
+        "aliases": ["AWS-02"],
+        "elevation_m": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.8110, 50.9615]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-WXS-003",
+      "properties": {
+        "name": "AWS-03 Zuidelijke Heuvelrug",
+        "entity_type": "WEATHER_STATION",
+        "description": "Upper catchment rain gauge monitoring runoff headwaters.",
+        "aliases": ["AWS-03"],
+        "elevation_m": 62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7510, 50.9445]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FLD-001",
+      "properties": {
+        "name": "Flood Zone A — Molenbeek Lowland Overflow",
+        "entity_type": "FLOOD_ZONE",
+        "description": "Active shallow inundation polygon across unconfined meadow and footbridge approaches.",
+        "aliases": ["Molenbeek Flood Zone"],
+        "zone_classification": "Uninhabited Park & Cycle Corridor"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [4.7565, 50.9555],
+            [4.7685, 50.9562],
+            [4.7692, 50.9602],
+            [4.7575, 50.9596],
+            [4.7565, 50.9555]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FLD-002",
+      "properties": {
+        "name": "Flood Zone B — Sint-Maarten Quayside Seepage",
+        "entity_type": "FLOOD_ZONE",
+        "description": "Localised quayside overtopping risk zone protected by demountable aluminium barriers.",
+        "aliases": ["Quayside Seepage Zone"],
+        "zone_classification": "Municipal Quayside"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [4.7720, 50.9590],
+            [4.7798, 50.9594],
+            [4.7795, 50.9624],
+            [4.7718, 50.9620],
+            [4.7720, 50.9590]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FLD-003",
+      "properties": {
+        "name": "Flood Zone C — Zuid Controlled Retention Basin",
+        "entity_type": "FLOOD_ZONE",
+        "description": "Engineered flood storage polder opened intentionally to shave downstream peak stage.",
+        "aliases": ["Retention Basin Zuid"],
+        "zone_classification": "Controlled Flood Storage"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [4.7820, 50.9485],
+            [4.7955, 50.9490],
+            [4.7950, 50.9550],
+            [4.7815, 50.9545],
+            [4.7820, 50.9485]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FLD-004",
+      "properties": {
+        "name": "Flood Zone D — Oosterveld Agricultural Washland",
+        "entity_type": "FLOOD_ZONE",
+        "description": "Seasonal pasture floodplain east of Oosterveld Viaduct.",
+        "aliases": ["Oosterveld Washland"],
+        "zone_classification": "Agricultural Pasture"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [4.8060, 50.9630],
+            [4.8195, 50.9642],
+            [4.8185, 50.9685],
+            [4.8055, 50.9675],
+            [4.8060, 50.9630]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FAC-001",
+      "properties": {
+        "name": "Valderen Municipal Coordination Centre",
+        "entity_type": "FACILITY",
+        "description": "Civilian flood coordination room managing barriers, road signage, and public notices.",
+        "aliases": ["Crisis Desk Valderen"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7740, 50.9655]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FAC-002",
+      "properties": {
+        "name": "Sint-Jozef Civic Hall Temporary Reception Centre",
+        "entity_type": "FACILITY",
+        "description": "Elevated dry reception point prepared for precautionary civilian support.",
+        "aliases": ["Sint-Jozef Shelter"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7705, 50.9742]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FAC-003",
+      "properties": {
+        "name": "Polder Pumping Station PS-01",
+        "entity_type": "FACILITY",
+        "description": "Archimedes screw pumping station regulating Zuid Retention Basin drainage.",
+        "aliases": ["Pumping Station PS-01"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7885, 50.9552]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ENT-FAC-004",
+      "properties": {
+        "name": "Valderen Public Works Barrier Depot",
+        "entity_type": "FACILITY",
+        "description": "Municipal storage yard for mobile sandbags, road signs, and aluminium stop-logs.",
+        "aliases": ["Public Works Depot"]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.7830, 50.9695]
+      }
+    }
+  ]
+}

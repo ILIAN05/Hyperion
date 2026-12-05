@@ -1,0 +1,5 @@
+id,entity_ref,source_id,observed_at,observed_property,observed_value,unit,latitude,longitude,quality_notes
+OBS-BAD-01,,SRC-PUB-002,2026-11-14T11:00:00Z,water_level_m,4.10,m,50.9600,4.7750,Missing entity_ref should be rejected with row error
+OBS-BAD-02,ENT-BRG-001,SRC-PUB-002,NOT-A-VALID-TIMESTAMP,operational_status,OPEN,,50.9606,4.7755,Malformed ISO timestamp should be rejected
+OBS-BAD-03,ENT-SEN-001,SRC-SEN-NET,2026-11-14T11:40:00Z,water_level_m,4.21,m,195.0000,4.7455,Invalid WGS84 latitude 195.0 outside [-90, 90]
+OBS-GOOD-IN-MIXED,ENT-SEN-005,SRC-SEN-NET,2026-11-14T11:55:00Z,water_level_cm,437,cm,50.9692,4.8205,Valid row alongside invalid rows to verify partial error reporting
